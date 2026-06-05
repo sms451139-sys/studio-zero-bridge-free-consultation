@@ -1,0 +1,1028 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>無料Web集客診断｜STUDIO ZERO BRIDGE</title>
+  <meta name="description" content="ホームページ・Googleマップ・Instagramを確認し、売上につながる改善点を3つ無料でご提案します。地域のお店向けのWeb集客診断。" />
+  <meta property="og:title" content="無料Web集客診断｜STUDIO ZERO BRIDGE" />
+  <meta property="og:description" content="あなたのお店のWeb導線を確認し、売上につながる改善点を3つ無料でご提案します。" />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --navy: #0B2341;
+      --blue: #0077B6;
+      --cyan: #23A8D9;
+      --ink: #152033;
+      --muted: #65758B;
+      --line: #DCE5EF;
+      --bg: #F7FAFC;
+      --paper: #FFFFFF;
+      --cream: #FDFBF6;
+      --success: #0E8F68;
+      --shadow: 0 24px 70px rgba(11, 35, 65, .10);
+      --radius: 28px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "YuGothic", "Noto Sans JP", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 84% 8%, rgba(35,168,217,.12), transparent 28%),
+        linear-gradient(180deg, #FFFFFF 0%, #F7FAFC 52%, #FFFFFF 100%);
+      line-height: 1.8;
+      letter-spacing: .02em;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(18px);
+      background: rgba(255,255,255,.78);
+      border-bottom: 1px solid rgba(220,229,239,.8);
+    }
+
+    .topbar-inner {
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: .12em;
+    }
+
+    .mark {
+      width: 38px;
+      height: 38px;
+      border: 3px solid var(--navy);
+      border-radius: 50%;
+      position: relative;
+      transform: rotate(-18deg);
+    }
+
+    .mark::after {
+      content: "";
+      position: absolute;
+      width: 44px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--navy), var(--cyan));
+      top: 15px;
+      left: -6px;
+      border-radius: 999px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      color: var(--muted);
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 999px;
+      padding: 14px 22px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      transition: .2s ease;
+      cursor: pointer;
+      letter-spacing: .03em;
+    }
+
+    .btn-primary {
+      color: #fff;
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      box-shadow: 0 14px 30px rgba(0,119,182,.24);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 38px rgba(0,119,182,.30);
+    }
+
+    .btn-secondary {
+      color: var(--navy);
+      background: #fff;
+      border-color: var(--line);
+      box-shadow: 0 12px 28px rgba(11, 35, 65, .06);
+    }
+
+    .hero {
+      padding: 76px 0 54px;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255,255,255,.8);
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 22px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 0 6px rgba(35,168,217,.12);
+    }
+
+    h1 {
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+      color: var(--navy);
+      font-size: clamp(40px, 6vw, 76px);
+      line-height: 1.12;
+      letter-spacing: .03em;
+      margin: 0 0 24px;
+    }
+
+    .lead {
+      font-size: clamp(17px, 2vw, 21px);
+      color: #334155;
+      margin: 0 0 28px;
+      max-width: 680px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+      margin: 30px 0 24px;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .trust {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 12px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .hero-card {
+      background: rgba(255,255,255,.88);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 82% 14%, rgba(35,168,217,.16), transparent 28%),
+        linear-gradient(135deg, rgba(255,255,255,0), rgba(0,119,182,.06));
+      pointer-events: none;
+    }
+
+    .diagnosis-panel {
+      position: relative;
+      display: grid;
+      gap: 18px;
+    }
+
+    .panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .panel-title {
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 22px;
+      line-height: 1.4;
+    }
+
+    .score {
+      min-width: 96px;
+      text-align: center;
+      padding: 10px 12px;
+      border-radius: 18px;
+      background: #F0F8FC;
+      color: var(--blue);
+      font-weight: 800;
+    }
+
+    .score span {
+      display: block;
+      font-size: 28px;
+      line-height: 1;
+    }
+
+    .flow {
+      display: grid;
+      gap: 12px;
+    }
+
+    .flow-item {
+      display: grid;
+      grid-template-columns: 38px 1fr;
+      gap: 14px;
+      align-items: start;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: rgba(255,255,255,.72);
+    }
+
+    .num {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 800;
+    }
+
+    .flow-item strong {
+      display: block;
+      color: var(--navy);
+      margin-bottom: 2px;
+    }
+
+    .flow-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    section {
+      padding: 64px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-head .label {
+      color: var(--blue);
+      font-weight: 800;
+      letter-spacing: .12em;
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+      color: var(--navy);
+      font-size: clamp(30px, 4vw, 48px);
+      line-height: 1.25;
+      margin: 0 0 14px;
+    }
+
+    .section-head p {
+      margin: 0 auto;
+      max-width: 720px;
+      color: var(--muted);
+    }
+
+    .problems {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .problem-card, .benefit-card, .case-card, .faq-item {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 14px 40px rgba(11, 35, 65, .06);
+    }
+
+    .problem-card .icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: #EEF8FC;
+      display: grid;
+      place-items: center;
+      color: var(--blue);
+      font-weight: 900;
+      margin-bottom: 14px;
+    }
+
+    .problem-card h3, .benefit-card h3, .case-card h3 {
+      color: var(--navy);
+      margin: 0 0 8px;
+      font-size: 19px;
+      line-height: 1.5;
+    }
+
+    .problem-card p, .benefit-card p, .case-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .diagnosis {
+      background: linear-gradient(180deg, #F8FBFD, #FFFFFF);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .benefit-card {
+      min-height: 230px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .benefit-card::after {
+      content: attr(data-no);
+      position: absolute;
+      right: 22px;
+      bottom: -14px;
+      font-size: 76px;
+      font-weight: 900;
+      color: rgba(0,119,182,.07);
+      line-height: 1;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      counter-reset: step;
+    }
+
+    .step {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 22px;
+      position: relative;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: "0" counter(step);
+      display: inline-flex;
+      color: var(--blue);
+      font-weight: 900;
+      margin-bottom: 10px;
+      letter-spacing: .08em;
+    }
+
+    .step strong {
+      display: block;
+      color: var(--navy);
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+
+    .step p {
+      color: var(--muted);
+      margin: 0;
+      font-size: 14px;
+    }
+
+    .cases {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .case-tag {
+      display: inline-flex;
+      color: var(--blue);
+      background: #EEF8FC;
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-weight: 800;
+      font-size: 12px;
+      margin-bottom: 14px;
+    }
+
+    .form-section {
+      padding: 72px 0 84px;
+    }
+
+    .form-wrap {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 26px;
+      align-items: start;
+    }
+
+    .form-side {
+      background: linear-gradient(180deg, #FFFFFF, #F8FBFD);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 96px;
+    }
+
+    .form-side h2 {
+      font-size: 38px;
+      text-align: left;
+    }
+
+    .check-list {
+      padding: 0;
+      margin: 24px 0 0;
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .check-list li {
+      display: grid;
+      grid-template-columns: 24px 1fr;
+      gap: 10px;
+      color: #334155;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      display: grid;
+      place-items: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #EAF8F2;
+      color: var(--success);
+      font-weight: 900;
+      font-size: 13px;
+    }
+
+    form {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .field {
+      display: grid;
+      gap: 7px;
+    }
+
+    .field.full { grid-column: 1 / -1; }
+
+    label {
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .required {
+      color: var(--blue);
+      font-size: 12px;
+      margin-left: 6px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      border: 1px solid #CED8E5;
+      border-radius: 14px;
+      padding: 13px 14px;
+      font: inherit;
+      color: var(--ink);
+      background: #fff;
+      outline: none;
+      transition: .18s ease;
+    }
+
+    textarea { min-height: 132px; resize: vertical; }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 4px rgba(0,119,182,.10);
+    }
+
+    .note {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .submit-area {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    button {
+      font: inherit;
+      border: 0;
+    }
+
+    .faq {
+      display: grid;
+      gap: 14px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .faq-item summary {
+      cursor: pointer;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 17px;
+    }
+
+    .faq-item p {
+      margin: 12px 0 0;
+      color: var(--muted);
+    }
+
+    .footer {
+      border-top: 1px solid var(--line);
+      padding: 32px 0;
+      background: #fff;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .floating-cta {
+      position: fixed;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
+      z-index: 30;
+      width: min(520px, calc(100% - 24px));
+      display: none;
+      background: rgba(255,255,255,.94);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px;
+      box-shadow: 0 18px 50px rgba(11,35,65,.18);
+      backdrop-filter: blur(16px);
+    }
+
+    .floating-cta a {
+      width: 100%;
+      padding: 13px 18px;
+    }
+
+    @media (max-width: 920px) {
+      .nav { display: none; }
+      .hero-grid, .form-wrap { grid-template-columns: 1fr; }
+      .problems, .benefits, .cases { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr 1fr; }
+      .form-side { position: static; }
+    }
+
+    @media (max-width: 640px) {
+      .container { width: min(100% - 28px, 1120px); }
+      .hero { padding: 48px 0 36px; }
+      .topbar-inner { height: 64px; }
+      .brand span { font-size: 13px; }
+      .mark { width: 32px; height: 32px; }
+      h1 { font-size: 42px; }
+      .hero-card { padding: 18px; }
+      .steps, .form-grid { grid-template-columns: 1fr; }
+      .form-side, form { padding: 22px; }
+      .floating-cta { display: flex; }
+      body { padding-bottom: 78px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#">
+        <span class="mark" aria-hidden="true"></span>
+        <span>STUDIO ZERO BRIDGE</span>
+      </a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a href="#diagnosis">診断内容</a>
+        <a href="#flow">流れ</a>
+        <a href="#case">対象業種</a>
+        <a href="#form" class="btn btn-primary">無料診断を申し込む</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">地域店舗向け｜30分無料Web集客診断</div>
+          <h1>売上につながる<br>Web導線を、<br>無料で見直します。</h1>
+          <p class="lead">
+            ホームページ・Googleマップ・Instagramを確認し、今すぐ改善できるポイントを
+            <strong>3つに絞って</strong>ご提案します。無理な営業はしません。
+          </p>
+          <div class="hero-actions">
+            <a href="#form" class="btn btn-primary">無料診断を申し込む</a>
+            <a href="#diagnosis" class="btn btn-secondary">診断内容を見る</a>
+          </div>
+          <div class="trust-row" aria-label="特徴">
+            <span class="trust">✓ 飲食店・美容室・整体院対応</span>
+            <span class="trust">✓ Googleマップ導線も確認</span>
+            <span class="trust">✓ 必要な場合のみ見積り</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="診断イメージ">
+          <div class="diagnosis-panel">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">Web集客導線チェック</div>
+                <div style="color:var(--muted);font-size:14px;">サイト・MEO・SNS・予約導線</div>
+              </div>
+              <div class="score"><span>3</span>改善点</div>
+            </div>
+
+            <div class="flow">
+              <div class="flow-item">
+                <div class="num">1</div>
+                <div>
+                  <strong>見つけられるか</strong>
+                  <p>Google検索・Googleマップでお店の魅力が伝わっているか確認。</p>
+                </div>
+              </div>
+              <div class="flow-item">
+                <div class="num">2</div>
+                <div>
+                  <strong>選ばれるか</strong>
+                  <p>写真・口コミ・メニュー・強みが初見で伝わるか確認。</p>
+                </div>
+              </div>
+              <div class="flow-item">
+                <div class="num">3</div>
+                <div>
+                  <strong>問い合わせにつながるか</strong>
+                  <p>電話・予約・LINE・来店まで迷わず進める導線か確認。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div class="label">PROBLEM</div>
+          <h2>こんな状態なら、<br>Web導線で損しているかもしれません。</h2>
+          <p>サイトを作って終わりではなく、「見つけられる → 信頼される → 問い合わせる」までの流れを整えることが大切です。</p>
+        </div>
+
+        <div class="problems">
+          <article class="problem-card">
+            <div class="icon">01</div>
+            <h3>ホームページはあるのに問い合わせが少ない</h3>
+            <p>見た目は悪くなくても、強み・料金・導線が弱いと予約や電話につながりません。</p>
+          </article>
+          <article class="problem-card">
+            <div class="icon">02</div>
+            <h3>Googleマップから選ばれているか不安</h3>
+            <p>写真、説明文、口コミ返信、投稿、カテゴリ設定で機会損失が起きていることがあります。</p>
+          </article>
+          <article class="problem-card">
+            <div class="icon">03</div>
+            <h3>SNSとサイトがバラバラになっている</h3>
+            <p>Instagramで興味を持った人が、次にどこへ進めばいいか分からない状態はもったいないです。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="diagnosis" class="diagnosis">
+      <div class="container">
+        <div class="section-head">
+          <div class="label">FREE DIAGNOSIS</div>
+          <h2>無料診断で見る3つのポイント</h2>
+          <p>専門用語ではなく、店舗オーナーさんにも分かる言葉で「今どこを直すべきか」をお伝えします。</p>
+        </div>
+
+        <div class="benefits">
+          <article class="benefit-card" data-no="01">
+            <h3>ホームページ改善</h3>
+            <p>ファーストビュー、サービス説明、料金、実績、問い合わせボタンなど、予約につながる構成になっているか確認します。</p>
+          </article>
+          <article class="benefit-card" data-no="02">
+            <h3>Googleマップ改善</h3>
+            <p>検索されたときに選ばれやすい情報設計になっているか、写真・口コミ・説明文の改善余地を見ます。</p>
+          </article>
+          <article class="benefit-card" data-no="03">
+            <h3>SNS・予約導線改善</h3>
+            <p>InstagramやLINE、予約ページ、電話までの流れがスムーズかを確認し、離脱しにくい導線をご提案します。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="flow">
+      <div class="container">
+        <div class="section-head">
+          <div class="label">FLOW</div>
+          <h2>無料診断の流れ</h2>
+          <p>申し込みから提案まで、なるべく手間がかからない形で進めます。</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <strong>フォーム送信</strong>
+            <p>店舗名・URL・困っていることを送ってください。</p>
+          </div>
+          <div class="step">
+            <strong>Web導線を確認</strong>
+            <p>サイト、Googleマップ、Instagram、予約導線を確認します。</p>
+          </div>
+          <div class="step">
+            <strong>改善点を3つ提案</strong>
+            <p>優先度の高い改善点を分かりやすくまとめます。</p>
+          </div>
+          <div class="step">
+            <strong>必要な場合のみ見積り</strong>
+            <p>制作や改善が必要な場合だけ、無理なく提案します。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="case" class="diagnosis">
+      <div class="container">
+        <div class="section-head">
+          <div class="label">TARGET</div>
+          <h2>特に相性の良い業種</h2>
+          <p>地域で選ばれる必要がある店舗・サービス業のWeb導線改善に向いています。</p>
+        </div>
+
+        <div class="cases">
+          <article class="case-card">
+            <span class="case-tag">飲食店</span>
+            <h3>ランチ・テイクアウト・予約を増やしたい</h3>
+            <p>メニュー、写真、地図、口コミ、SNS導線を整理して、来店・注文につなげます。</p>
+          </article>
+          <article class="case-card">
+            <span class="case-tag">美容室・サロン</span>
+            <h3>新規予約・指名予約を増やしたい</h3>
+            <p>雰囲気、得意メニュー、価格、予約導線を整え、初回予約の不安を減らします。</p>
+          </article>
+          <article class="case-card">
+            <span class="case-tag">整体院・クリニック・士業</span>
+            <h3>信頼感を高めて相談につなげたい</h3>
+            <p>専門性、実績、相談の流れを分かりやすく伝え、問い合わせまでのハードルを下げます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="form" class="form-section">
+      <div class="container form-wrap">
+        <aside class="form-side">
+          <div class="label" style="color:var(--blue);font-weight:800;letter-spacing:.12em;font-size:13px;">CONTACT</div>
+          <h2>30分無料相談を<br>申し込む</h2>
+          <p style="color:var(--muted);margin:0;">
+            まずは無料で現状を確認します。今すぐ制作を依頼する予定がなくても大丈夫です。
+          </p>
+          <ul class="check-list">
+            <li>売上につながる改善点を3つ提案</li>
+            <li>Googleマップ・SNS・予約導線も確認</li>
+            <li>営業目的の押し売りはしません</li>
+          </ul>
+        </aside>
+
+        <form id="diagnosisForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">お名前<span class="required">必須</span></label>
+              <input id="name" name="name" required placeholder="例：山田 太郎" />
+            </div>
+            <div class="field">
+              <label for="shop">店舗名・会社名<span class="required">必須</span></label>
+              <input id="shop" name="shop" required placeholder="例：〇〇整体院" />
+            </div>
+            <div class="field">
+              <label for="industry">業種</label>
+              <select id="industry" name="industry">
+                <option value="">選択してください</option>
+                <option>飲食店</option>
+                <option>美容室・サロン</option>
+                <option>整体院・治療院</option>
+                <option>クリニック</option>
+                <option>士業</option>
+                <option>その他ローカルビジネス</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tel">電話番号</label>
+              <input id="tel" name="tel" placeholder="例：090-1234-5678" />
+            </div>
+            <div class="field full">
+              <label for="email">メールアドレス<span class="required">必須</span></label>
+              <input id="email" name="email" type="email" required placeholder="例：sample@example.com" />
+            </div>
+            <div class="field full">
+              <label for="website">ホームページURL</label>
+              <input id="website" name="website" type="url" placeholder="https://example.com" />
+            </div>
+            <div class="field full">
+              <label for="map">GoogleマップURL</label>
+              <input id="map" name="map" placeholder="Googleマップの店舗ページURL" />
+            </div>
+            <div class="field full">
+              <label for="instagram">Instagram URL</label>
+              <input id="instagram" name="instagram" placeholder="https://instagram.com/..." />
+            </div>
+            <div class="field full">
+              <label for="message">今困っていること・相談したいこと<span class="required">必須</span></label>
+              <textarea id="message" name="message" required placeholder="例：ホームページはあるが問い合わせが少ない。Googleマップからの来店を増やしたい。"></textarea>
+            </div>
+            <div class="field full">
+              <label for="method">希望する相談方法</label>
+              <select id="method" name="method">
+                <option>メール</option>
+                <option>電話</option>
+                <option>Zoom</option>
+                <option>LINE</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="submit-area">
+            <button class="btn btn-primary" type="submit">無料診断を申し込む</button>
+            <span class="note">送信ボタンを押すと、入力内容をまとめたメール作成画面が開きます。</span>
+          </div>
+          <p class="note">
+            ※このフォームは静的LP用の簡易設定です。正式運用時はGoogleフォーム、formrun、Notion、Supabaseなどへの送信に変更できます。
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div class="label">FAQ</div>
+          <h2>よくある質問</h2>
+        </div>
+        <div class="faq">
+          <details class="faq-item">
+            <summary>本当に無料ですか？</summary>
+            <p>はい。現状確認と改善点3つの提案は無料です。制作や改善作業が必要な場合のみ、見積りをご提案します。</p>
+          </details>
+          <details class="faq-item">
+            <summary>ホームページがなくても相談できますか？</summary>
+            <p>できます。Googleマップ、Instagram、LINE、予約導線など、今あるものを見て改善点をご提案します。</p>
+          </details>
+          <details class="faq-item">
+            <summary>相談したら必ず契約しないといけませんか？</summary>
+            <p>いいえ。無理な営業はしません。まずは今どこを改善すべきかを知る機会としてご利用ください。</p>
+          </details>
+          <details class="faq-item">
+            <summary>どんな業種が対象ですか？</summary>
+            <p>飲食店、美容室、整体院、クリニック、士業など、地域で選ばれる必要がある店舗・サービス業と相性が良いです。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="floating-cta">
+    <a href="#form" class="btn btn-primary">無料Web集客診断を申し込む</a>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <span class="mark" aria-hidden="true"></span>
+        <span>STUDIO ZERO BRIDGE</span>
+      </div>
+      <div>© STUDIO ZERO BRIDGE. Web制作 / LP制作 / MEO改善 / 予約導線設計</div>
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById('diagnosisForm');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const data = Object.fromEntries(new FormData(form).entries());
+      const subject = encodeURIComponent('無料Web集客診断の申し込み');
+      const body = encodeURIComponent(
+`無料Web集客診断の申し込みです。
+
+【お名前】
+${data.name || ''}
+
+【店舗名・会社名】
+${data.shop || ''}
+
+【業種】
+${data.industry || ''}
+
+【電話番号】
+${data.tel || ''}
+
+【メールアドレス】
+${data.email || ''}
+
+【ホームページURL】
+${data.website || ''}
+
+【GoogleマップURL】
+${data.map || ''}
+
+【Instagram URL】
+${data.instagram || ''}
+
+【希望する相談方法】
+${data.method || ''}
+
+【今困っていること・相談したいこと】
+${data.message || ''}
+`
+      );
+
+      window.location.href = `mailto:hello@zerowebstudio.jp?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
